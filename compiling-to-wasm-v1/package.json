@@ -1,0 +1,13 @@
+{
+  "name": "compiling-to-wasm-v1",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "binaryen": "^123.0.0"
+  }
+}
